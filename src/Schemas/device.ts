@@ -16,7 +16,7 @@ export interface ConfigDevice {
     /**
      * Type of device
      */
-    deviceType: string;
+    deviceType: 'light' | 'shade';
 
     /**
      * Gets or sets a value that determines whether is dimmable 
